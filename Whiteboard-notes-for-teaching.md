@@ -8,7 +8,7 @@ Write on classroom whiteboards for easy reference throughout the course:
 2. Add an **output** to your **UI**
 3. Tell your **server** how to assemble inputs into outputs
 
-### Rules (for #3)
+### Rules (for #3):
 
 - Save objects you want to display to `output$<id>`
 - Build reactive objects using a `render*()` function
